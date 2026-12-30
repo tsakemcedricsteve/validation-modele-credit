@@ -1,0 +1,4 @@
+projet,usage,cote_de_risque,etat,prochaine_revision
+"1. Validation d'un modèle de risque de crédit","Prédire le défaut de paiement — régression logistique v1 (30 déc. 2026), AUC 0,7707, rappel 35,6 % au seuil 0,5 ; sans SEX ni AGE, AUC inchangée ; avis : approuvé sous conditions, aide à la revue humaine seulement",Moyenne,"Première version complète en ligne (README, SQL, R, graphiques, fiche de gouvernance)","Janvier 2027 : Power BI et deuxième modèle de comparaison"
+2. Attrition de clients (churn),À définir,,Prévu mars-avril 2027,
+3. Classement de plaintes bancaires (CFPB),À définir,,Prévu été-automne 2027,
